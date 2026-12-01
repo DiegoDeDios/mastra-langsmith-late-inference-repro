@@ -1,0 +1,20 @@
+{
+    "name": "mastra-langsmith-late-inference-repro",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Minimal reproduction: @mastra/langsmith exports the final model call as a chain run when it ends after its model generation span, so the LangSmith trajectory loses the tool result and the answer",
+    "type": "module",
+    "scripts": {
+        "start": "node index.mjs"
+    },
+    "engines": {
+        "node": ">=22.13.0"
+    },
+    "dependencies": {
+        "@mastra/core": "1.87.0-alpha.4",
+        "@mastra/langsmith": "1.5.0-alpha.1",
+        "@mastra/observability": "1.24.4-alpha.1",
+        "langsmith": "0.11.8",
+        "zod": "4.6.7"
+    }
+}
